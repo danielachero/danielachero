@@ -6,7 +6,7 @@ I work on applied microeconometrics and impact evaluation, mostly with survey,
 panel and administrative data from Latin America.
 
 **Research interests:** causal inference · gender and labour economics ·
-financial inclusion · agricultural development · political economy
+agricultural development 
 
 **Tools:** Stata · R (Quarto) · SurveyCTO · KoboToolbox · LaTeX · Python (basic)
 
